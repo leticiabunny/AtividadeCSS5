@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    padding: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+}
+
+h2 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.container {
+    display: flex;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+/* Itens com padding: 15px e fundo colorido */
+.item {
+    padding: 15px;
+    background-color: #1e40af;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* 4 containers, cada um com um fundo diferente */
+.inicio {
+    justify-content: flex-start;
+    background-color: #dbeafe;
+}
+
+.centro {
+    justify-content: center;
+    background-color: #dcfce7;
+}
+
+.entre {
+    justify-content: space-between;
+    background-color: #fef9c3;
+}
+
+.ao-redor {
+    justify-content: space-around;
+    background-color: #fce7f3;
+}

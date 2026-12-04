@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px 10px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    font-size: 36px;
+}
+
+header p {
+    margin: 0;
+    color: #aaa;
+}
+
+/* Container com display: flex, flex-wrap, justify-content e gap */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 30px 15px;
+}
+
+/* Cada card com largura de 220px */
+.card {
+    width: 220px;
+    background-color: #1f1f1f;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Efeito hover com escala */
+.card:hover {
+    transform: scale(1.06);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+.card a {
+    display: block;
+}
+
+/* Imagem com altura de 180px */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.card p {
+    margin: 0;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    padding: 10px 20px 30px;
+}
+
+/* Responsivo: em tela pequena, 1 card por linha */
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+}

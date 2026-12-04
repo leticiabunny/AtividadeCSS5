@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7ed;
+    padding: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #9a3412;
+}
+
+h2 {
+    font-size: 18px;
+    color: #7c2d12;
+}
+
+.container {
+    display: flex;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+/* Itens com padding: 10px e fundo colorido */
+.item {
+    padding: 10px;
+    background-color: #ea580c;
+    color: white;
+    font-weight: bold;
+    width: 50px;
+    text-align: center;
+    border: 1px solid #9a3412;
+}
+
+/* 3 containers, cada um com fundo diferente */
+.sem-gap {
+    gap: 0;
+    background-color: #fed7aa;
+}
+
+.gap-10 {
+    gap: 10px;
+    background-color: #bbf7d0;
+}
+
+.gap-30 {
+    gap: 30px;
+    background-color: #bfdbfe;
+}

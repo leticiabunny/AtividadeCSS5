@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0fdfa;
+    padding: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #115e59;
+}
+
+h2 {
+    font-size: 18px;
+    color: #134e4a;
+}
+
+/* Container com fundo, padding e gap: 10px */
+.container {
+    display: flex;
+    gap: 10px;
+    padding: 15px;
+    background-color: #ccfbf1;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+/* 1 - Sem wrap: os itens ficam todos na mesma linha (e encolhem) */
+.sem-wrap {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+
+/* Mantém os 150px de cada item (sem encolher); o container ganha rolagem */
+.sem-wrap .item {
+    flex-shrink: 0;
+}
+
+/* 2 - Com wrap: os itens quebram para a próxima linha */
+.com-wrap {
+    flex-wrap: wrap;
+}
+
+/* Cada item com width: 150px e height: 80px */
+.item {
+    width: 150px;
+    height: 80px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Cores diferentes para cada item */
+.c1 { background-color: #ef4444; }
+.c2 { background-color: #f97316; }
+.c3 { background-color: #eab308; }
+.c4 { background-color: #22c55e; }
+.c5 { background-color: #14b8a6; }
+.c6 { background-color: #3b82f6; }
+.c7 { background-color: #8b5cf6; }
+.c8 { background-color: #ec4899; }

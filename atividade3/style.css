@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.grade {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.bloco {
+    width: 300px;
+}
+
+.bloco h2 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.bloco p {
+    margin-top: 0;
+    color: #94a3b8;
+}
+
+/* Cada container com fundo e altura definidos */
+.container {
+    display: flex;
+    gap: 8px;
+    height: 180px;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.item {
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #0f172a;
+}
+
+/* Itens com cores diferentes */
+.a { background-color: #fbbf24; }
+.b { background-color: #34d399; }
+.c { background-color: #f472b6; }
+
+/* Os 5 valores de align-items */
+.topo {
+    align-items: flex-start;
+    background-color: #1e3a8a;
+}
+
+.meio {
+    align-items: center;
+    background-color: #581c87;
+}
+
+.base {
+    align-items: flex-end;
+    background-color: #7c2d12;
+}
+
+.esticado {
+    align-items: stretch;
+    background-color: #134e4a;
+}
+
+.linha-texto {
+    align-items: baseline;
+    background-color: #3f3f46;
+}
+
+.grande { font-size: 28px; }
+.pequeno { font-size: 12px; }
